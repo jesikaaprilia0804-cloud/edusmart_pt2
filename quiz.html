@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quiz EduSmart</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="dashboard-page" onload="initFeaturePage('quiz')">
+  <header class="topbar">
+    <div class="logo-area">
+      <div class="logo-circle">ES</div>
+      <div>
+        <div class="title">EduSmart</div>
+        <div class="subtle">Halaman quiz</div>
+      </div>
+    </div>
+    <nav class="menu">
+      <a href="dashboard.html" class="menu-btn">Dashboard</a>
+      <a href="materi.html" class="menu-btn">Materi</a>
+      <a href="quiz.html" class="menu-btn active">Quiz</a>
+      <a href="kelas.html" class="menu-btn">Kelas</a>
+      <a href="profil.html" class="menu-btn">Profil</a>
+      <button onclick="logout()" class="btn-logout">Keluar</button>
+    </nav>
+  </header>
+
+  <main class="dashboard-container">
+    <section class="section-shell">
+      <div class="page-head">
+        <div>
+          <p class="eyebrow">Pusat evaluasi</p>
+          <h1 id="featureTitle">Quiz dan penilaian</h1>
+          <p id="featureDescription">Lihat quiz aktif, status pengerjaan, dan ringkasan evaluasi dalam tampilan yang lebih jelas.</p>
+          <div class="filter-row">
+            <span class="filter-chip">🟢 Aktif</span>
+            <span class="filter-chip">🟡 Deadline dekat</span>
+            <span class="filter-chip">✅ Selesai</span>
+          </div>
+        </div>
+        <button class="ghost-btn" id="featureAction">Buat quiz</button>
+      </div>
+
+      <div class="feature-grid" id="featureGrid"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
